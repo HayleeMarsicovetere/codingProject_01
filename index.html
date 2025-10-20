@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="cp_1.js"></script>
+</head>
+<body>
+
+    <div class="title">
+        <h1>Feedback Form</h1>
+    </div>
+    </br>
+    </br>
+    </br>
+    <div class="fullFeedback">
+        <!---Username Section-->
+        <div class="username">
+            <h1 class="usernameHeading">Username</h1>
+            <div class="usernameInput">
+                <input type="text" id="usernameBox" placeholder="ex. Barbara Smith">
+            </div>
+        </div>
+        </br>
+        </br>
+
+        <!---Email Section-->
+        <div class="email">
+            <h1 class="emailHeading">Email</h1>
+            <div class="emailInput">
+                <input type="text" id="emailBox" placeholder="ex. john.matthews@gmail.com">
+            </div>
+        </div>
+        </br>
+        </br>
+        </br>
+
+        <!--Comment Section-->
+        <div class="comment">
+            <h1 class="commentHeading">Comment</h1>
+            <div class="commentInput">
+                <input type="text" id="commentBox" placeholder="Type any comments here">
+            </div>
+            <div class="row">
+                <label><span id="totalWords">0</span> Words</label>
+            </div>
+         </div>
+        </br>
+        </br>
+        </br>
+        </br>
+    </div>
+
+
+    <!--Button Section-->
+    <div id="button">
+       <button class="submit" type="submit">Submit</button>
+    </div>
+    </br>
+    </br>
+
+    <!---Submitted Section-->
+    <div id="submissions">
+        <h1 class="submissionHeading">Thank You for your Submission!</h1>
+    </div>
+
+    <!-- -javascript-->
+    <script>
+        //set addEventListener
+        document.getElementById
+        ('button').addEventListener
+        ('click', function(){
+            
+            //get input value from text-area
+            const textArea = document.getElementsByClassName('fullFeedback');
+            const newComment = textArea.value;
+            
+            //create a p-tag
+            const p = document.createElement('p');
+            
+            //set newcomment value here
+            p.innerText = newComment;
+            
+            //push or append p to div
+            const commentBox = document.getElementById('submissions');
+            commentBox.appendChild(p);
+
+        })
+    </script>
+    
+</body>
+</html>
